@@ -1,0 +1,32 @@
+/* Делаем заголовок крупным и с отступом */
+h1 {
+  margin-bottom: 30px;
+  font-weight: bold;
+}
+
+/* Стили для серого блока с контентом */
+.content-box {
+  background-color: #999999; /* Темно-серый фон */
+  color: black;
+  padding: 20px;
+  margin-top: 15px;
+  min-height: 1000px; /* Обязательно, чтобы был скролл! */
+}
+
+/* Стили для заголовка внутри блока */
+.content-box h3 {
+  margin-top: 0;
+  font-weight: bold;
+}
+
+/* Стилизация выпадающего меню (чтобы было на всю ширину и выделялось) */
+.navbar-nav {
+  margin: 0;
+  background-color: #f8f8f8;
+  border: 1px solid #e7e7e7;
+}
+
+.navbar-nav li a {
+  border-bottom: 1px solid #ddd;
+  color: #555 !important;
+}
